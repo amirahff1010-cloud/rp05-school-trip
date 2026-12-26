@@ -20,4 +20,12 @@ School Trip Seat Booking helps students book a seat on a school trip and know if
 
 3. Ask a teammate to review it. She approves and merges. Never merge your own pull request.
 
-Team:
+## Team
+
+- Amira: Product Owner
+
+- Shahad: Software Developer
+
+- Nagham: QA Tester
+
+- Sarah: QA Engineer
